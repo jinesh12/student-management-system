@@ -170,6 +170,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Your Name**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+**Jinesh Makwana**  
+📧 makwanajinesh47@gmail.com 
+[GitHub](https://github.com/jinesh12)
